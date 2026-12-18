@@ -3,14 +3,14 @@
   <channel>
     <title>そうせいチャット STG</title>
     <item>
-      <title>Version 2.7.5</title>
-      <sparkle:version>2.7.5</sparkle:version>
-      <pubDate>Tue, 01 Dec 2026 06:23:23 +0900</pubDate>
+      <title>Version 2.7.9</title>
+      <sparkle:version>2.7.9</sparkle:version>
+      <pubDate>Fri, 18 Dec 2026 08:23:24 +0900</pubDate>
       <enclosure
-        url="https://github.com/sousei-dev/sousei-releases/releases/download/stg.2.7.5/sousei_app_staging_setup_2.7.5.exe"
-        sparkle:version="2.7.5"
-        length="12874097"
-        sparkle:dsaSignature="MDwCHFaJ9pSQe+nZTc8/a/oQ8Ka9RDl9nZgybqlVqWwCHEjmMDERBe22RdHwFYZxUGMo8k/k1R6vwxUj2Wk="
+        url="https://github.com/sousei-dev/sousei-releases/releases/download/stg.2.7.9/sousei_app_staging_setup_2.7.9.exe"
+        sparkle:version="2.7.9"
+        length="12880734"
+        sparkle:dsaSignature="MDwCHGbien73dqUiVDp81XAMsxAEKkZ8MWX/7iPg25QCHDyLbc/SP6GM/Qy8EXZDpcKRV3oyZGZYmKr0lCc="
         type="application/octet-stream"
       />
     </item>
