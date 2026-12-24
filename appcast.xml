@@ -3,14 +3,14 @@
   <channel>
     <title>そうせいチャット</title>
     <item>
-      <title>Version 2.7.6</title>
-      <sparkle:version>2.7.6</sparkle:version>
-      <pubDate>Tue, 01 Dec 2026 06:42:20 +0900</pubDate>
+      <title>Version 2.8.1</title>
+      <sparkle:version>2.8.1</sparkle:version>
+      <pubDate>Thu, 24 Dec 2026 01:09:20 +0900</pubDate>
       <enclosure
-        url="https://github.com/sousei-dev/sousei-releases/releases/download/v.2.7.6/sousei_app_setup_2.7.6.exe"
-        sparkle:version="2.7.6"
-        length="12863756"
-        sparkle:dsaSignature="MDwCHBF1YNBios9I+zDmmyEuTCUXi2TdwTE/T60yXiwCHFS+FnKPzgBABwWb3/KKCMJHVSgFCZwh/5POtaQ="
+        url="https://github.com/sousei-dev/sousei-releases/releases/download/v.2.8.1/sousei_app_setup_2.8.1.exe"
+        sparkle:version="2.8.1"
+        length="12876900"
+        sparkle:dsaSignature="MDwCHE6vGvQiattiKNZgdoEJ35gQRWM30YeLjhQaDXICHHdwFF+EmPvXpu5X8q5L7uC72vbikHcDfKrawng="
         type="application/octet-stream"
       />
     </item>
